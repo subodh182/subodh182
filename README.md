@@ -173,7 +173,7 @@ const subodh = {
 <!-- Add your actual project links and descriptions here -->
 | Project | Description | Tech Stack | Links |
 |---------|-------------|------------|-------|
-| **Portfolio Website** | Personal portfolio showcasing projects | HTML, CSS, JavaScript | [![GitHub](https://img.shields.io/badge/GitHub-View-00D9FF?style=flat&logo=github)](https://github.com/subodh182) |
+| **Portfolio Website** | Personal portfolio showcasing projects | HTML, CSS, JavaScript | [![GitHub](https://img.shields.io/badge/GitHub-View-00D9FF?style=flat&logo=github)](https://portfolio-fawn-two-e2hj2d26ps.vercel.app/) |
 | **E-Commerce Platform** | Full-stack shopping platform | MERN Stack | [![GitHub](https://img.shields.io/badge/GitHub-View-00D9FF?style=flat&logo=github)](https://github.com/subodh182) |
 | **Task Manager App** | Productivity app with authentication | React, Node.js, MongoDB | [![GitHub](https://img.shields.io/badge/GitHub-View-00D9FF?style=flat&logo=github)](https://github.com/subodh182) |
 
